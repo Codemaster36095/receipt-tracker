@@ -1,0 +1,7 @@
+# Build output
+build/
+
+# Local signing material / machine-specific config
+*.jks
+*.keystore
+local.properties
